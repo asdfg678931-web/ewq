@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>사업 분야 | Nextep Dynamics</title>
+    <meta name="description" content="Nextep Dynamics의 6대 핵심 사업 분야: 재난구조 로보틱스, 서비스 로봇, 스마트팩토리, 소비자 AI, 국방·보안, 로봇 SW 플랫폼을 소개합니다.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="business.css?v=2">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">본문 바로가기</a>
+
+    <!-- Navbar -->
+    <nav class="navbar" role="navigation" aria-label="메인 네비게이션">
+        <div class="nav-container" style="max-width: 1200px; margin: 0 auto;">
+            <a href="index.html" class="logo" aria-label="홈으로 이동">NEXTEP<span>DYNAMICS</span></a>
+            <ul class="nav-links">
+                <li><a href="about.html"      class="nav-item">회사소개</a></li>
+                <li><a href="index.html#products" class="nav-item">제품소개</a></li>
+                <li><a href="business.html"   class="nav-item active">사업분야</a></li>
+                <li><a href="index.html#department" class="nav-item">학과소개</a></li>
+                <li><a href="board.html"      class="nav-item">고객게시판</a></li>
+            </ul>
+            <button class="hamburger" aria-label="메뉴 열기" aria-expanded="false" tabindex="0">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main-content">
+
+        <!-- ═══════════════════════════════════════
+             HERO
+        ═══════════════════════════════════════ -->
+        <section class="biz-hero" aria-label="사업 분야 소개 헤더">
+            <canvas id="biz-canvas" aria-hidden="true"></canvas>
+            <div class="biz-hero-grid" aria-hidden="true"></div>
+
+            <div class="biz-hero-inner" style="max-width: 1200px; margin: 0 auto;">
+                <div class="biz-hero-eyebrow fade-in-up">
+                    <span class="badge">Business Areas</span>
+                    <span class="biz-domain-pill">6 Core Domains</span>
+                </div>
+
+                <h1 class="fade-in-up delay-1">
+                    기술로 세상을<br>
+                    <span class="gradient-text">바꾸는 6가지 방법</span>
+                </h1>
+
+                <p class="biz-hero-desc fade-in-up delay-2">
+                    Nextep Dynamics는 로봇소프트웨어과의 최첨단 기술력을 바탕으로<br>
+                    산업 전 분야의 문제를 해결하는 <strong>6대 핵심 사업 영역</strong>을 운영합니다.
+                </p>
+
+                <!-- 핵심 지표 -->
+                <div class="biz-kpi-row fade-in-up delay-3" aria-label="핵심 사업 지표">
+                    <div class="biz-kpi" tabindex="0">
+                        <span class="biz-kpi-num" id="kpi-domains">0</span>
+                        <span class="biz-kpi-unit">개</span>
+                        <span class="biz-kpi-label">사업 도메인</span>
+                    </div>
+                    <div class="biz-kpi-sep" aria-hidden="true"></div>
+                    <div class="biz-kpi" tabindex="0">
+                        <span class="biz-kpi-num" id="kpi-market">0</span>
+                        <span class="biz-kpi-unit">조 원+</span>
+                        <span class="biz-kpi-label">글로벌 목표 시장</span>
+                    </div>
+                    <div class="biz-kpi-sep" aria-hidden="true"></div>
+                    <div class="biz-kpi" tabindex="0">
+                        <span class="biz-kpi-num" id="kpi-tech">0</span>
+                        <span class="biz-kpi-unit">+</span>
+                        <span class="biz-kpi-label">적용 핵심 기술</span>
+                    </div>
+                    <div class="biz-kpi-sep" aria-hidden="true"></div>
+                    <div class="biz-kpi" tabindex="0">
+                        <span class="biz-kpi-num" id="kpi-products">0</span>
+                        <span class="biz-kpi-unit">개</span>
+                        <span class="biz-kpi-label">자체 개발 제품</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 스크롤 유도 -->
+            <a href="#domain-1" class="biz-scroll-cue" aria-label="아래로 스크롤" tabindex="0">
+                <div class="biz-scroll-mouse"><div class="biz-scroll-dot"></div></div>
+                <span>SCROLL</span>
+            </a>
+        </section>
+
+        <!-- ═══════════════════════════════════════
+             사업 개요 띠
+        ═══════════════════════════════════════ -->
+        <section class="biz-overview" aria-labelledby="overview-title">
+            <div class="biz-overview-inner" style="max-width: 1200px; margin: 0 auto;">
+                <div class="section-title">
+                    <h2 id="overview-title">사업 포트폴리오 개요</h2>
+                    <p>소프트웨어 × 하드웨어 × AI — 세 축이 만나는 곳에 우리가 있습니다</p>
+                </div>
+
+                <!-- 6개 도메인 빠른 탐색 -->
+                <div class="biz-domain-nav fade-in" role="list" aria-label="6대 사업 도메인 바로가기">
+                    <a href="#domain-1" class="biz-dnav-item" role="listitem" tabindex="0" id="dnav-1">
+                        <span class="biz-dnav-icon" aria-hidden="true">🦾</span>
+                        <span>재난구조<br>로보틱스</span>
+                    </a>
+                    <a href="#domain-2" class="biz-dnav-item" role="listitem" tabindex="0" id="dnav-2">
+                        <span class="biz-dnav-icon" aria-hidden="true">🍽️</span>
+                        <span>서비스<br>로봇</span>
+                    </a>
+                    <a href="#domain-3" class="biz-dnav-item" role="listitem" tabindex="0" id="dnav-3">
+                        <span class="biz-dnav-icon" aria-hidden="true">🏭</span>
+                        <span>스마트<br>팩토리</span>
+                    </a>
+                    <a href="#domain-4" class="biz-dnav-item" role="listitem" tabindex="0" id="dnav-4">
+                        <span class="biz-dnav-icon" aria-hidden="true">🤖</span>
+                        <span>소비자<br>AI 로봇</span>
+                    </a>
+                    <a href="#domain-5" class="biz-dnav-item" role="listitem" tabindex="0" id="dnav-5">
+                        <span class="biz-dnav-icon" aria-hidden="true">🛡️</span>
+                        <span>국방·<br>보안</span>
+                    </a>
+                    <a href="#domain-6" class="biz-dnav-item" role="listitem" tabindex="0" id="dnav-6">
+                        <span class="biz-dnav-icon" aria-hidden="true">💻</span>
+                        <span>로봇 SW<br>플랫폼</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════
+             DOMAIN 1 — 재난구조 로보틱스
+        ═══════════════════════════════════════ -->
+        <section id="domain-1" class="biz-domain" aria-labelledby="d1-title">
+            <div class="biz-domain-inner" style="max-width: 1200px; margin: 0 auto;">
+                <!-- 좌: 비주얼 -->
+                <div class="biz-visual slide-in-left">
+                    <div class="biz-visual-card" tabindex="0">
+                        <div class="biz-visual-badge rescue">B2G</div>
+                        <div class="biz-visual-icon-wrap rescue-bg" aria-hidden="true">
+                            <span class="biz-big-icon">🦾</span>
+                        </div>
+                        <div class="biz-visual-stats" aria-label="재난구조 로보틱스 핵심 수치">
+                            <div class="bvstat">
+                                <span class="bvstat-n">12</span>
+                                <span class="bvstat-l">하체 자유도(DOF)</span>
+                            </div>
+                            <div class="bvstat">
+                                <span class="bvstat-n">&lt;1ms</span>
+                                <span class="bvstat-l">제어 주기 지연</span>
+                            </div>
+                            <div class="bvstat">
+                                <span class="bvstat-n">3D</span>
+                                <span class="bvstat-l">LiDAR 지형 매핑</span>
+                            </div>
+                        </div>
+                        <div class="biz-market-bar" aria-label="시장 규모">
+                            <span class="biz-market-label">글로벌 재난구조 로봇 시장</span>
+                            <div class="biz-bar-wrap" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100">
+                                <div class="biz-bar-fill rescue-fill" data-w="78"></div>
+                            </div>
+                            <span class="biz-market-val">약 8.4조 원 (2030년 예측)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 우: 텍스트 -->
+                <div class="biz-text slide-in-right">
+                    <div class="biz-domain-num" aria-hidden="true">01</div>
+                    <span class="biz-sector-tag rescue-tag">재난구조 로보틱스</span>
+                    <h2 id="d1-title">사람이 갈 수 없는 곳,<br>우리의 로봇이 갑니다</h2>
+                    <p class="biz-lead">화재, 붕괴, 홍수 현장에서 인명을 구하는 최전선 기술. Nextep Dynamics의 고기동 이족보행 로봇은 극한 환경에서 24시간 작동하도록 설계되었습니다.</p>
+                    <p class="biz-body">실시간 밸런싱 제어 알고리즘과 LiDAR 기반 3D 지형 매핑을 결합하여, 잔해가 가득한 재난 현장을 사람처럼 돌파합니다. C/C++ 기반 Real-time Linux 위에서 구동되는 제어 시스템은 1ms 이하의 초저지연 응답속도를 보장하며, 이는 상용 휴머노이드와 동급 이상의 성능입니다.</p>
+
+                    <div class="biz-features" role="list">
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon rescue-icon" aria-hidden="true">⚡</div>
+                            <div>
+                                <strong>초저지연 제어</strong>
+                                <p>Real-time Linux + 자체 설계 관절 — 1ms 이하 응답</p>
+                            </div>
+                        </div>
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon rescue-icon" aria-hidden="true">🗺️</div>
+                            <div>
+                                <strong>3D 자율 지형 분석</strong>
+                                <p>3D LiDAR + 9축 IMU 데이터 융합으로 실시간 지도 생성</p>
+                            </div>
+                        </div>
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon rescue-icon" aria-hidden="true">🚁</div>
+                            <div>
+                                <strong>공중·지상 복합 정찰</strong>
+                                <p>사족보행 로봇 + 드론 격납 스테이션 연동으로 선행 탐색</p>
+                            </div>
+                        </div>
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon rescue-icon" aria-hidden="true">🎯</div>
+                            <div>
+                                <strong>B2G 전략 목표</strong>
+                                <p>2030년 소방청·구조대와의 협력 MOU 체결 추진 중</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="biz-tags">
+                        <span class="tag">이족보행 제어</span>
+                        <span class="tag">LiDAR SLAM</span>
+                        <span class="tag">역운동학(IK)</span>
+                        <span class="tag">C/C++ RT-Linux</span>
+                        <span class="tag">드론 연동</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════
+             DOMAIN 2 — 서비스 로봇
+        ═══════════════════════════════════════ -->
+        <section id="domain-2" class="biz-domain biz-domain-alt" aria-labelledby="d2-title">
+            <div class="biz-domain-inner biz-domain-inner-rev" style="max-width: 1200px; margin: 0 auto;">
+                <div class="biz-visual slide-in-right">
+                    <div class="biz-visual-card" tabindex="0">
+                        <div class="biz-visual-badge service">B2B</div>
+                        <div class="biz-visual-icon-wrap service-bg" aria-hidden="true">
+                            <span class="biz-big-icon">🍽️</span>
+                        </div>
+                        <!-- 라이브 대시보드 미니 -->
+                        <div class="biz-mini-dash" aria-label="서빙 로봇 실시간 모니터링">
+                            <div class="biz-dash-row">
+                                <span class="biz-dash-dot service-dot"></span>
+                                <span class="biz-dash-title">실시간 관제 연동 중</span>
+                            </div>
+                            <div class="biz-dash-data">
+                                <div><span>상태</span><span class="biz-dash-val" id="biz-live-status">자율 주행 중</span></div>
+                                <div><span>배터리</span>
+                                    <div class="biz-mini-bar" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
+                                        <div class="biz-mini-fill service-fill" id="biz-mini-bat" style="width:82%"></div>
+                                    </div>
+                                    <span id="biz-bat-txt">82%</span>
+                                </div>
+                                <div><span>오늘 배송</span><span class="biz-dash-val" id="biz-delivery-count">0</span></div>
+                            </div>
+                        </div>
+                        <div class="biz-market-bar">
+                            <span class="biz-market-label">글로벌 서비스 로봇 시장</span>
+                            <div class="biz-bar-wrap" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
+                                <div class="biz-bar-fill service-fill" data-w="92"></div>
+                            </div>
+                            <span class="biz-market-val">약 37조 원 (2030년 예측)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="biz-text slide-in-left">
+                    <div class="biz-domain-num" aria-hidden="true">02</div>
+                    <span class="biz-sector-tag service-tag">서비스 로보틱스</span>
+                    <h2 id="d2-title">현장 경험이 만든<br>가장 실용적인 서빙 로봇</h2>
+                    <p class="biz-lead">아웃백 스테이크하우스에서 직접 서빙하며 겪은 현장의 불편함. 그 경험이 지능형 F&B 서빙 로봇과 Firebase 기반 통합 관제 솔루션으로 탄생했습니다.</p>
+                    <p class="biz-body">단순한 경로 추종을 넘어, AI 비전으로 동적 장애물을 회피하고 매장 맵을 실시간으로 갱신하는 SLAM 기술을 탑재했습니다. 웹 대시보드를 통해 관리자는 여러 대의 로봇을 동시 관제할 수 있으며, Firebase Realtime Database와의 연동으로 배송 완료 알림, 배터리 관리, 에러 리포트까지 한 화면에서 처리합니다.</p>
+
+                    <div class="biz-features" role="list">
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon service-icon" aria-hidden="true">🗺️</div>
+                            <div>
+                                <strong>자율주행 SLAM</strong>
+                                <p>매장 내 동적 장애물 실시간 회피 및 경로 재계획</p>
+                            </div>
+                        </div>
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon service-icon" aria-hidden="true">📡</div>
+                            <div>
+                                <strong>Firebase 실시간 관제</strong>
+                                <p>다수 로봇 동시 모니터링·제어 웹 대시보드</p>
+                            </div>
+                        </div>
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon service-icon" aria-hidden="true">👁️</div>
+                            <div>
+                                <strong>AI 비전 안전 시스템</strong>
+                                <p>사람/사물 인식 기반 충돌 방지 및 보행자 우선 정책</p>
+                            </div>
+                        </div>
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon service-icon" aria-hidden="true">📊</div>
+                            <div>
+                                <strong>운영 데이터 분석</strong>
+                                <p>일일 배송 횟수, 동선 효율, 피크타임 자동 최적화</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="biz-tags">
+                        <span class="tag">자율주행(SLAM)</span>
+                        <span class="tag">비전 AI</span>
+                        <span class="tag">Firebase 관제</span>
+                        <span class="tag">ROS2</span>
+                        <span class="tag">Python</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════
+             DOMAIN 3 — 스마트팩토리
+        ═══════════════════════════════════════ -->
+        <section id="domain-3" class="biz-domain" aria-labelledby="d3-title">
+            <div class="biz-domain-inner" style="max-width: 1200px; margin: 0 auto;">
+                <div class="biz-visual slide-in-left">
+                    <div class="biz-visual-card" tabindex="0">
+                        <div class="biz-visual-badge factory">B2B</div>
+                        <div class="biz-visual-icon-wrap factory-bg" aria-hidden="true">
+                            <span class="biz-big-icon">🏭</span>
+                        </div>
+                        <!-- 불량 감지 시뮬레이터 -->
+                        <div class="biz-defect-demo" aria-label="AI 불량 감지 데모">
+                            <div class="biz-defect-header">
+                                <span class="biz-dash-dot factory-dot"></span>
+                                <span>AI 비전 검사 — 실시간</span>
+                            </div>
+                            <div class="biz-defect-grid" aria-label="제품 불량 검사 그리드" id="defect-grid">
+                                <!-- JS로 생성 -->
+                            </div>
+                            <div class="biz-defect-result">
+                                정확도 <strong id="defect-accuracy">99.4</strong>% &nbsp;|&nbsp; 불량 <strong id="defect-count">0</strong>건 감지
+                            </div>
+                        </div>
+                        <div class="biz-market-bar">
+                            <span class="biz-market-label">스마트팩토리 AI 비전 시장</span>
+                            <div class="biz-bar-wrap" role="progressbar" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100">
+                                <div class="biz-bar-fill factory-fill" data-w="68"></div>
+                            </div>
+                            <span class="biz-market-val">약 19조 원 (2028년 예측)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="biz-text slide-in-right">
+                    <div class="biz-domain-num" aria-hidden="true">03</div>
+                    <span class="biz-sector-tag factory-tag">스마트팩토리 솔루션</span>
+                    <h2 id="d3-title">딥러닝이 불량을<br>0.01mm 단위로 잡아냅니다</h2>
+                    <p class="biz-lead">조립 라인을 통과하는 부품의 미세한 스크래치, 변형, 오조립을 실시간으로 감지하고 PLC와 연동해 불량품을 자동 분류합니다.</p>
+                    <p class="biz-body">Python 기반 딥러닝 추론 엔진(CNN/YOLOv8)과 C# 기반 PLC 통신 미들웨어를 결합한 통합 아키텍처로, AI의 두뇌와 공장 설비의 손발을 하나로 연결합니다. 초당 5개 이상 물체를 추적하는 Object Tracking 알고리즘은 생산 라인의 멈춤 없이 24시간 무인 가동을 가능하게 합니다. 6축 협동 로봇 암과 결합한 스마트 패키징 솔루션까지 제공하여 공장 자동화의 처음부터 끝까지 책임집니다.</p>
+
+                    <div class="biz-features" role="list">
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon factory-icon" aria-hidden="true">🔍</div>
+                            <div>
+                                <strong>딥러닝 불량 검출 (99.4% 정확도)</strong>
+                                <p>YOLOv8 + 커스텀 CNN으로 0.01mm 스크래치까지 감지</p>
+                            </div>
+                        </div>
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon factory-icon" aria-hidden="true">⚙️</div>
+                            <div>
+                                <strong>PLC 초저지연 통신</strong>
+                                <p>C# Modbus/OPC-UA 브릿지 — AI 판정 즉시 기계 제어</p>
+                            </div>
+                        </div>
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon factory-icon" aria-hidden="true">🦾</div>
+                            <div>
+                                <strong>협동 로봇 암 연동 패키징</strong>
+                                <p>6축 로봇 암이 정상품·불량품 자동 분류 및 포장</p>
+                            </div>
+                        </div>
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon factory-icon" aria-hidden="true">📈</div>
+                            <div>
+                                <strong>수율 극대화 리포트</strong>
+                                <p>불량 패턴 분석·공정 개선 제안 자동화 대시보드</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="biz-tags">
+                        <span class="tag">딥러닝(YOLOv8)</span>
+                        <span class="tag">PLC 통신</span>
+                        <span class="tag">Object Tracking</span>
+                        <span class="tag">Python / C#</span>
+                        <span class="tag">협동 로봇 암</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════
+             DOMAIN 4 — 소비자 AI 로봇
+        ═══════════════════════════════════════ -->
+        <section id="domain-4" class="biz-domain biz-domain-alt" aria-labelledby="d4-title">
+            <div class="biz-domain-inner biz-domain-inner-rev" style="max-width: 1200px; margin: 0 auto;">
+                <div class="biz-visual slide-in-right">
+                    <div class="biz-visual-card" tabindex="0">
+                        <div class="biz-visual-badge consumer">B2C</div>
+                        <div class="biz-visual-icon-wrap consumer-bg" aria-hidden="true">
+                            <span class="biz-big-icon">🤖</span>
+                        </div>
+                        <!-- 감정 표현 데모 -->
+                        <div class="biz-emotion-demo" aria-label="AI 반려 로봇 감정 표현 데모">
+                            <div class="biz-emotion-face" id="robot-face" aria-live="polite" aria-label="로봇 표정">
+                                <div class="biz-eye left-eye"><div class="biz-pupil"></div></div>
+                                <div class="biz-eye right-eye"><div class="biz-pupil"></div></div>
+                                <div class="biz-mouth" id="robot-mouth"></div>
+                            </div>
+                            <span class="biz-emotion-label" id="emotion-label" aria-label="현재 감정 상태">😊 기쁨 모드</span>
+                        </div>
+                        <div class="biz-market-bar">
+                            <span class="biz-market-label">소비자 로봇 시장 (B2C)</span>
+                            <div class="biz-bar-wrap" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
+                                <div class="biz-bar-fill consumer-fill" data-w="55"></div>
+                            </div>
+                            <span class="biz-market-val">약 11조 원 (2030년 예측)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="biz-text slide-in-left">
+                    <div class="biz-domain-num" aria-hidden="true">04</div>
+                    <span class="biz-sector-tag consumer-tag">소비자 AI 로봇</span>
+                    <h2 id="d4-title">책상 위의 작은 동반자,<br>나만의 AI 비서</h2>
+                    <p class="biz-lead">음성으로 일정을 관리하고, LED로 감정을 표현하며, 코드를 수정해 성격까지 바꿀 수 있는 오픈소스 데스크탑 AI 반려 로봇.</p>
+                    <p class="biz-body">아두이노 기반 하드웨어 위에 Python 음성 인식(STT/TTS)과 감정 표현 알고리즘을 결합하여, 일반 소비자도 쉽게 커스터마이징할 수 있는 개방형 플랫폼을 제공합니다. LED 매트릭스 표정, 서보 모터 제스처, GPT API 연동 대화 기능이 기본 탑재되며, 소스코드를 공개하여 교육용 코딩 학습 도구로도 활용됩니다. 'Hello, Robot' 커뮤니티를 통해 전 세계 사용자와 커스텀 페르소나를 공유할 수 있습니다.</p>
+
+                    <div class="biz-features" role="list">
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon consumer-icon" aria-hidden="true">🎤</div>
+                            <div>
+                                <strong>자연어 음성 인식·합성</strong>
+                                <p>Python Whisper STT + TTS — 한국어 최적화 대화 엔진</p>
+                            </div>
+                        </div>
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon consumer-icon" aria-hidden="true">💡</div>
+                            <div>
+                                <strong>감정 표현 LED + 제스처</strong>
+                                <p>6가지 감정 모드 — 기쁨·슬픔·놀람·집중·졸음·화남</p>
+                            </div>
+                        </div>
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon consumer-icon" aria-hidden="true">🔧</div>
+                            <div>
+                                <strong>완전 오픈소스 커스터마이징</strong>
+                                <p>GitHub 공개 코드 — 성격·LED 패턴·대화 스크립트 수정 가능</p>
+                            </div>
+                        </div>
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon consumer-icon" aria-hidden="true">🎓</div>
+                            <div>
+                                <strong>코딩 교육 플랫폼 연계</strong>
+                                <p>초·중학생 대상 로봇 코딩 교육 교재와 커리큘럼 제공</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="biz-tags">
+                        <span class="tag">음성 인식/합성</span>
+                        <span class="tag">아두이노</span>
+                        <span class="tag">GPT API</span>
+                        <span class="tag">오픈소스</span>
+                        <span class="tag">Python</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════
+             DOMAIN 5 — 국방·보안
+        ═══════════════════════════════════════ -->
+        <section id="domain-5" class="biz-domain" aria-labelledby="d5-title">
+            <div class="biz-domain-inner" style="max-width: 1200px; margin: 0 auto;">
+                <div class="biz-visual slide-in-left">
+                    <div class="biz-visual-card" tabindex="0">
+                        <div class="biz-visual-badge defense">B2G</div>
+                        <div class="biz-visual-icon-wrap defense-bg" aria-hidden="true">
+                            <span class="biz-big-icon">🛡️</span>
+                        </div>
+                        <div class="biz-visual-stats">
+                            <div class="bvstat">
+                                <span class="bvstat-n">24h</span>
+                                <span class="bvstat-l">무인 경계 운용</span>
+                            </div>
+                            <div class="bvstat">
+                                <span class="bvstat-n">500m</span>
+                                <span class="bvstat-l">탐지 유효 반경</span>
+                            </div>
+                            <div class="bvstat">
+                                <span class="bvstat-n">AES</span>
+                                <span class="bvstat-l">암호화 통신</span>
+                            </div>
+                        </div>
+                        <div class="biz-market-bar">
+                            <span class="biz-market-label">국방·보안 로봇 시장</span>
+                            <div class="biz-bar-wrap" role="progressbar" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100">
+                                <div class="biz-bar-fill defense-fill" data-w="72"></div>
+                            </div>
+                            <span class="biz-market-val">약 24조 원 (2030년 예측)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="biz-text slide-in-right">
+                    <div class="biz-domain-num" aria-hidden="true">05</div>
+                    <span class="biz-sector-tag defense-tag">국방·보안 로보틱스</span>
+                    <h2 id="d5-title">위험 지역의 첫 번째<br>눈과 귀가 됩니다</h2>
+                    <p class="biz-lead">사족보행 로봇과 드론이 협력하는 공중·지상 복합 정찰 플랫폼으로, 사람이 접근할 수 없는 위험 구역의 실시간 감시와 상황 인식을 제공합니다.</p>
+                    <p class="biz-body">C++ 역운동학(Inverse Kinematics) 알고리즘으로 울퉁불퉁한 지형을 안정적으로 돌파하는 사족보행 로봇이 상단에 장착된 드론을 이착륙시키며 공중 수색 데이터를 실시간으로 동기화합니다. AES-256 암호화 통신과 오프라인 작동 모드로 전파 방해 환경에서도 임무를 지속합니다. 2026년 방산 전시회 출품을 목표로 개발 중입니다.</p>
+
+                    <div class="biz-features" role="list">
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon defense-icon" aria-hidden="true">🕵️</div>
+                            <div>
+                                <strong>공중·지상 복합 정찰</strong>
+                                <p>드론(공중) + 사족보행(지상) 동기화 실시간 매핑</p>
+                            </div>
+                        </div>
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon defense-icon" aria-hidden="true">🔒</div>
+                            <div>
+                                <strong>AES-256 보안 통신</strong>
+                                <p>전파 방해 환경에서도 독립 작동 가능한 오프라인 모드</p>
+                            </div>
+                        </div>
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon defense-icon" aria-hidden="true">🌙</div>
+                            <div>
+                                <strong>야간 열화상 카메라</strong>
+                                <p>주·야간 표적 인식 및 침입자 자동 알람 시스템</p>
+                            </div>
+                        </div>
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon defense-icon" aria-hidden="true">🤝</div>
+                            <div>
+                                <strong>군·경 협력 로드맵</strong>
+                                <p>방산 전시회 출품 및 군사연구소 기술 협력 추진</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="biz-tags">
+                        <span class="tag">역운동학(IK)</span>
+                        <span class="tag">드론 군집</span>
+                        <span class="tag">C++ / ROS2</span>
+                        <span class="tag">AES 암호화</span>
+                        <span class="tag">열화상 카메라</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════
+             DOMAIN 6 — 로봇 SW 플랫폼
+        ═══════════════════════════════════════ -->
+        <section id="domain-6" class="biz-domain biz-domain-alt" aria-labelledby="d6-title">
+            <div class="biz-domain-inner biz-domain-inner-rev" style="max-width: 1200px; margin: 0 auto;">
+                <div class="biz-visual slide-in-right">
+                    <div class="biz-visual-card" tabindex="0">
+                        <div class="biz-visual-badge platform">B2B·B2D</div>
+                        <div class="biz-visual-icon-wrap platform-bg" aria-hidden="true">
+                            <span class="biz-big-icon">💻</span>
+                        </div>
+                        <!-- 코드 스니펫 -->
+                        <div class="biz-code-block" aria-label="로봇 SW 플랫폼 코드 예시">
+                            <div class="biz-code-header">
+                                <span class="biz-code-dot r"></span>
+                                <span class="biz-code-dot y"></span>
+                                <span class="biz-code-dot g"></span>
+                                <span class="biz-code-fname">nextep_sdk.py</span>
+                            </div>
+                            <pre class="biz-code-body"><span class="c-kw">from</span> nextep_sdk <span class="c-kw">import</span> RobotCore, Sensor
+
+<span class="c-cm"># 로봇 초기화 — 3줄이면 충분합니다</span>
+robot <span class="c-op">=</span> RobotCore(model<span class="c-op">=</span><span class="c-str">"ND-X1"</span>)
+robot.attach(Sensor.LIDAR_3D)
+robot.start() <span class="c-cm"># 자율 모드 시작</span></pre>
+                        </div>
+                        <div class="biz-market-bar">
+                            <span class="biz-market-label">로봇 미들웨어·SDK 시장</span>
+                            <div class="biz-bar-wrap" role="progressbar" aria-valuenow="48" aria-valuemin="0" aria-valuemax="100">
+                                <div class="biz-bar-fill platform-fill" data-w="48"></div>
+                            </div>
+                            <span class="biz-market-val">약 6.2조 원 (2028년 예측)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="biz-text slide-in-left">
+                    <div class="biz-domain-num" aria-hidden="true">06</div>
+                    <span class="biz-sector-tag platform-tag">로봇 SW 플랫폼</span>
+                    <h2 id="d6-title">로봇 개발의 진입장벽을<br>단 3줄의 코드로 낮춥니다</h2>
+                    <p class="biz-lead">Nextep SDK — 하드웨어 추상화 레이어부터 AI 추론, 클라우드 연동까지. 누구나 쉽게 로봇 소프트웨어를 개발할 수 있는 통합 플랫폼.</p>
+                    <p class="biz-body">ROS2 기반으로 구축된 Nextep SDK는 다양한 로봇 하드웨어를 추상화하여 개발자가 비즈니스 로직에만 집중할 수 있도록 합니다. LiDAR, 카메라, IMU 센서의 데이터 융합부터 경로 계획, AI 추론 파이프라인까지 모두 모듈화되어 있으며, Firebase와의 클라우드 연동 및 REST API를 통한 원격 제어 기능을 내장합니다. 동양미래대학교 산학협력을 통해 학생 개발자에게 무료 라이선스를 제공하며, 오픈 이노베이션 생태계를 구축합니다.</p>
+
+                    <div class="biz-features" role="list">
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon platform-icon" aria-hidden="true">🧩</div>
+                            <div>
+                                <strong>하드웨어 추상화 레이어</strong>
+                                <p>ROS2 기반 — 다양한 로봇에 동일 API로 접근</p>
+                            </div>
+                        </div>
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon platform-icon" aria-hidden="true">🧠</div>
+                            <div>
+                                <strong>온디바이스 AI 추론 엔진</strong>
+                                <p>ONNX Runtime 기반 경량 모델 — 클라우드 없이 에지 추론</p>
+                            </div>
+                        </div>
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon platform-icon" aria-hidden="true">☁️</div>
+                            <div>
+                                <strong>클라우드 연동 REST API</strong>
+                                <p>Firebase + REST API로 원격 모니터링·OTA 업데이트</p>
+                            </div>
+                        </div>
+                        <div class="biz-feat" role="listitem" tabindex="0">
+                            <div class="biz-feat-icon platform-icon" aria-hidden="true">🎓</div>
+                            <div>
+                                <strong>산학협력 무료 라이선스</strong>
+                                <p>동양미래대학교 학생·연구자 무료 제공 + 기술 멘토링</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="biz-tags">
+                        <span class="tag">ROS2</span>
+                        <span class="tag">ONNX Runtime</span>
+                        <span class="tag">REST API</span>
+                        <span class="tag">Firebase</span>
+                        <span class="tag">오픈소스 SDK</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════
+             시장 기회 & 기술 스택 종합
+        ═══════════════════════════════════════ -->
+        <section class="biz-market-section" aria-labelledby="market-title">
+            <div class="biz-market-inner" style="max-width: 1200px; margin: 0 auto;">
+                <div class="section-title">
+                    <h2 id="market-title">글로벌 시장 기회</h2>
+                    <p>Nextep Dynamics가 공략하는 6개 시장의 합산 규모</p>
+                </div>
+
+                <div class="biz-market-grid fade-in" role="list">
+                    <div class="biz-mcard" role="listitem" tabindex="0">
+                        <span class="biz-mcard-icon" aria-hidden="true">🦾</span>
+                        <span class="biz-mcard-sector">재난구조</span>
+                        <span class="biz-mcard-val rescue-text">8.4조 원</span>
+                        <div class="biz-mcard-bar"><div class="biz-mcard-fill rescue-fill" data-w="84"></div></div>
+                    </div>
+                    <div class="biz-mcard" role="listitem" tabindex="0">
+                        <span class="biz-mcard-icon" aria-hidden="true">🍽️</span>
+                        <span class="biz-mcard-sector">서비스 로봇</span>
+                        <span class="biz-mcard-val service-text">37조 원</span>
+                        <div class="biz-mcard-bar"><div class="biz-mcard-fill service-fill" data-w="100"></div></div>
+                    </div>
+                    <div class="biz-mcard" role="listitem" tabindex="0">
+                        <span class="biz-mcard-icon" aria-hidden="true">🏭</span>
+                        <span class="biz-mcard-sector">스마트팩토리</span>
+                        <span class="biz-mcard-val factory-text">19조 원</span>
+                        <div class="biz-mcard-bar"><div class="biz-mcard-fill factory-fill" data-w="51"></div></div>
+                    </div>
+                    <div class="biz-mcard" role="listitem" tabindex="0">
+                        <span class="biz-mcard-icon" aria-hidden="true">🤖</span>
+                        <span class="biz-mcard-sector">소비자 AI</span>
+                        <span class="biz-mcard-val consumer-text">11조 원</span>
+                        <div class="biz-mcard-bar"><div class="biz-mcard-fill consumer-fill" data-w="30"></div></div>
+                    </div>
+                    <div class="biz-mcard" role="listitem" tabindex="0">
+                        <span class="biz-mcard-icon" aria-hidden="true">🛡️</span>
+                        <span class="biz-mcard-sector">국방·보안</span>
+                        <span class="biz-mcard-val defense-text">24조 원</span>
+                        <div class="biz-mcard-bar"><div class="biz-mcard-fill defense-fill" data-w="65"></div></div>
+                    </div>
+                    <div class="biz-mcard" role="listitem" tabindex="0">
+                        <span class="biz-mcard-icon" aria-hidden="true">💻</span>
+                        <span class="biz-mcard-sector">로봇 SW</span>
+                        <span class="biz-mcard-val platform-text">6.2조 원</span>
+                        <div class="biz-mcard-bar"><div class="biz-mcard-fill platform-fill" data-w="17"></div></div>
+                    </div>
+                </div>
+
+                <div class="biz-total fade-in" tabindex="0" aria-label="합산 시장 규모">
+                    <span class="biz-total-label">6개 사업 분야 합산 목표 시장</span>
+                    <span class="biz-total-num">약 <strong id="total-market">105.6</strong>조 원</span>
+                    <span class="biz-total-sub">글로벌 예측 시장 규모 (2028~2030년 기준)</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════
+             CTA
+        ═══════════════════════════════════════ -->
+        <section class="biz-cta fade-in" aria-labelledby="biz-cta-title">
+            <h2 id="biz-cta-title">함께 미래를 만들어 가실 파트너를 찾습니다</h2>
+            <p>투자 문의, 기술 협력, 공동 연구 어떤 형태든 환영합니다. 우리의 기술이 당신의 문제를 해결할 수 있습니다.</p>
+            <div class="biz-cta-btns">
+                <a href="board.html" class="btn btn-primary" id="btn-biz-contact">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                    파트너십 문의
+                </a>
+                <a href="index.html#products" class="btn btn-secondary" id="btn-biz-products">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                    제품 라인업 보기
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-logo">NEXTEP<span>DYNAMICS</span></div>
+            <p>Powered by Dongyang Mirae Univ. Robot Software Dept.</p>
+            <p class="copyright">© 2026 Nextep Dynamics. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="business.js"></script>
+</body>
+</html>
